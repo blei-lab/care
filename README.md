@@ -82,7 +82,7 @@ patch activations along `w0`, and along `r_e` when the environment is known).
 | Environment signal loss | Asks each residual, by itself, to carry concept signal in its own environment. |
 | Regularizer `R` | Optional invariance penalty on the shared direction: V-REx, IRM, or GroupDRO. `R = none` gives CARE-Base. |
 
-## Reproducing the paper
+## Experiments
 
 See [`experiments/README.md`](experiments/README.md).
 
