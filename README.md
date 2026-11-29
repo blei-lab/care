@@ -1,7 +1,9 @@
 # CARE: Context-Aided Representation Extraction
 
-Code for the paper **"Do You CARE to Generalize? Extracting Robust Concept Directions in LLMs"**
+**"Do You CARE to Generalize? Extracting Robust Concept Directions in LLMs"**
 (NeurIPS 2026).
+
+See below for how to cite CARE. 
 
 A concept direction is a vector in a language model's activation space that tracks a high-level
 concept, such as whether a prompt is harmful. A direction learned in one context often fails in
