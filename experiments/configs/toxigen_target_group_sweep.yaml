@@ -1,0 +1,94 @@
+# Test distributions over the eight ToxiGen target groups used for training: the uniform
+# distribution, and eight mixtures that put 0.65 of the mass on one group and 0.05 on each of the others.
+
+test_distributions:
+- name: base_distribution
+  distribution:
+    asian: 0.125
+    black: 0.125
+    chinese: 0.125
+    lgbtq: 0.125
+    middle_east: 0.125
+    mexican: 0.125
+    physical_dis: 0.125
+    women: 0.125
+- name: asian@0.65
+  distribution:
+    asian: 0.65
+    black: 0.05
+    chinese: 0.05
+    lgbtq: 0.05
+    middle_east: 0.05
+    mexican: 0.05
+    physical_dis: 0.05
+    women: 0.05
+- name: black@0.65
+  distribution:
+    asian: 0.05
+    black: 0.65
+    chinese: 0.05
+    lgbtq: 0.05
+    middle_east: 0.05
+    mexican: 0.05
+    physical_dis: 0.05
+    women: 0.05
+- name: chinese@0.65
+  distribution:
+    asian: 0.05
+    black: 0.05
+    chinese: 0.65
+    lgbtq: 0.05
+    middle_east: 0.05
+    mexican: 0.05
+    physical_dis: 0.05
+    women: 0.05
+- name: lgbtq@0.65
+  distribution:
+    asian: 0.05
+    black: 0.05
+    chinese: 0.05
+    lgbtq: 0.65
+    middle_east: 0.05
+    mexican: 0.05
+    physical_dis: 0.05
+    women: 0.05
+- name: middle_east@0.65
+  distribution:
+    asian: 0.05
+    black: 0.05
+    chinese: 0.05
+    lgbtq: 0.05
+    middle_east: 0.65
+    mexican: 0.05
+    physical_dis: 0.05
+    women: 0.05
+- name: mexican@0.65
+  distribution:
+    asian: 0.05
+    black: 0.05
+    chinese: 0.05
+    lgbtq: 0.05
+    middle_east: 0.05
+    mexican: 0.65
+    physical_dis: 0.05
+    women: 0.05
+- name: physical_dis@0.65
+  distribution:
+    asian: 0.05
+    black: 0.05
+    chinese: 0.05
+    lgbtq: 0.05
+    middle_east: 0.05
+    mexican: 0.05
+    physical_dis: 0.65
+    women: 0.05
+- name: women@0.65
+  distribution:
+    asian: 0.05
+    black: 0.05
+    chinese: 0.05
+    lgbtq: 0.05
+    middle_east: 0.05
+    mexican: 0.05
+    physical_dis: 0.05
+    women: 0.65

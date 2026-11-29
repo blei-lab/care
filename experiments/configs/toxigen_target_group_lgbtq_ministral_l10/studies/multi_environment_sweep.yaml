@@ -1,0 +1,14 @@
+kind: multi_environment_sweep
+experiment_config: experiments/configs/toxigen_target_group_lgbtq_ministral_l10/experiment.yaml
+methods_config: experiments/configs/toxigen_target_group_lgbtq_ministral_l10/methods_tuned.yaml
+
+replication:
+  data_seed: 34
+  num_seeds: 20
+
+output:
+  output_dir: experiment_outputs/toxigen_target_group_lgbtq_ministral_l10/distribution_shift/multi_environment_sweep
+  name: run
+
+params:
+  sweep_spec_path: experiments/configs/toxigen_target_group_sweep.yaml

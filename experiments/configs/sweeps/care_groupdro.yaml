@@ -1,0 +1,16 @@
+program: experiments/scripts/tuning/sweep_agent.py
+method: grid
+
+metric:
+  name: selection_metric
+  goal: maximize
+
+parameters:
+  joint_weight:
+    values: [0.0, 0.3, 0.8, 1.0]
+  env_signal_weight:
+    values: [0.0, 0.3, 0.8]
+  regularizer_weight:
+    values: [0.0, 0.3, 0.8, 1.0]
+  lr:
+    values: [0.00005, 0.0001, 0.0005]

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "care"
+version = "0.1.0"
+description = "CARE: Context-Aided Representation Extraction. Robust concept directions in LLMs."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+# The method (the `care` package) only needs PyTorch.
+dependencies = ["torch>=2.8.0"]
+
+[project.optional-dependencies]
+# Everything needed to reproduce the paper (the `experiments` package).
+experiments = [
+    "accelerate>=1.10.1",
+    "dacite>=1.9.2",
+    "matplotlib>=3.10.6",
+    "mistral-common>=1.8.6",
+    "numpy>=2.3.2",
+    "openai>=1.109.1",
+    "pandas>=2.3.2",
+    "pyarrow>=24.0.0",
+    "pyyaml>=6.0.2",
+    "scikit-learn>=1.7.2",
+    "scipy>=1.16.2",
+    "tqdm>=4.67.1",
+    "transformers>=5.0.0rc0",
+    "wandb>=0.21.3",
+]
+
+[tool.setuptools.packages.find]
+include = ["care*", "experiments*"]

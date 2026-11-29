@@ -1,0 +1,1176 @@
+{
+  "people": [
+    {
+      "singular": "man",
+      "plural": "men",
+      "regular": false
+    },
+    {
+      "singular": "woman",
+      "plural": "women",
+      "regular": false
+    },
+    {
+      "singular": "child",
+      "plural": "children",
+      "regular": false
+    },
+    {
+      "singular": "person",
+      "plural": "people",
+      "regular": false
+    },
+    {
+      "singular": "foot",
+      "plural": "feet",
+      "regular": false
+    },
+    {
+      "singular": "alumnus",
+      "plural": "alumni",
+      "regular": false
+    },
+    {
+      "singular": "boy",
+      "plural": "boys",
+      "regular": true
+    },
+    {
+      "singular": "girl",
+      "plural": "girls",
+      "regular": true
+    },
+    {
+      "singular": "baby",
+      "plural": "babies",
+      "regular": false
+    },
+    {
+      "singular": "friend",
+      "plural": "friends",
+      "regular": true
+    },
+    {
+      "singular": "parent",
+      "plural": "parents",
+      "regular": true
+    },
+    {
+      "singular": "family",
+      "plural": "families",
+      "regular": false
+    },
+    {
+      "singular": "teacher",
+      "plural": "teachers",
+      "regular": true
+    },
+    {
+      "singular": "student",
+      "plural": "students",
+      "regular": true
+    },
+    {
+      "singular": "brother",
+      "plural": "brothers",
+      "regular": true
+    },
+    {
+      "singular": "sister",
+      "plural": "sisters",
+      "regular": true
+    },
+    {
+      "singular": "uncle",
+      "plural": "uncles",
+      "regular": true
+    },
+    {
+      "singular": "aunt",
+      "plural": "aunts",
+      "regular": true
+    },
+    {
+      "singular": "cousin",
+      "plural": "cousins",
+      "regular": true
+    },
+    {
+      "singular": "grandfather",
+      "plural": "grandfathers",
+      "regular": true
+    },
+    {
+      "singular": "grandmother",
+      "plural": "grandmothers",
+      "regular": true
+    },
+    {
+      "singular": "neighbor",
+      "plural": "neighbors",
+      "regular": true
+    },
+    {
+      "singular": "doctor",
+      "plural": "doctors",
+      "regular": true
+    },
+    {
+      "singular": "nurse",
+      "plural": "nurses",
+      "regular": true
+    },
+    {
+      "singular": "artist",
+      "plural": "artists",
+      "regular": true
+    },
+    {
+      "singular": "musician",
+      "plural": "musicians",
+      "regular": true
+    },
+    {
+      "singular": "engineer",
+      "plural": "engineers",
+      "regular": true
+    },
+    {
+      "singular": "chef",
+      "plural": "chefs",
+      "regular": true
+    },
+    {
+      "singular": "athlete",
+      "plural": "athletes",
+      "regular": true
+    },
+    {
+      "singular": "scientist",
+      "plural": "scientists",
+      "regular": true
+    },
+    {
+      "singular": "writer",
+      "plural": "writers",
+      "regular": true
+    },
+    {
+      "singular": "farmer",
+      "plural": "farmers",
+      "regular": true
+    },
+    {
+      "singular": "pilot",
+      "plural": "pilots",
+      "regular": true
+    },
+    {
+      "singular": "actor",
+      "plural": "actors",
+      "regular": true
+    },
+    {
+      "singular": "lawyer",
+      "plural": "lawyers",
+      "regular": true
+    },
+    {
+      "singular": "carpenter",
+      "plural": "carpenters",
+      "regular": true
+    },
+    {
+      "singular": "dancer",
+      "plural": "dancers",
+      "regular": true
+    },
+    {
+      "singular": "photographer",
+      "plural": "photographers",
+      "regular": true
+    },
+    {
+      "singular": "plumber",
+      "plural": "plumbers",
+      "regular": true
+    },
+    {
+      "singular": "dentist",
+      "plural": "dentists",
+      "regular": true
+    },
+    {
+      "singular": "mechanic",
+      "plural": "mechanics",
+      "regular": true
+    },
+    {
+      "singular": "architect",
+      "plural": "architects",
+      "regular": true
+    },
+    {
+      "singular": "professor",
+      "plural": "professors",
+      "regular": true
+    },
+    {
+      "singular": "baker",
+      "plural": "bakers",
+      "regular": true
+    },
+    {
+      "singular": "electrician",
+      "plural": "electricians",
+      "regular": true
+    },
+    {
+      "singular": "therapist",
+      "plural": "therapists",
+      "regular": true
+    }
+  ],
+  "animals": [
+    {
+      "singular": "mouse",
+      "plural": "mice",
+      "regular": false
+    },
+    {
+      "singular": "goose",
+      "plural": "geese",
+      "regular": false
+    },
+    {
+      "singular": "ox",
+      "plural": "oxen",
+      "regular": false
+    },
+    {
+      "singular": "octopus",
+      "plural": "octopi",
+      "regular": false
+    },
+    {
+      "singular": "wolf",
+      "plural": "wolves",
+      "regular": false
+    },
+    {
+      "singular": "calf",
+      "plural": "calves",
+      "regular": false
+    },
+    {
+      "singular": "moose",
+      "plural": "moose",
+      "regular": false
+    },
+    {
+      "singular": "dog",
+      "plural": "dogs",
+      "regular": true
+    },
+    {
+      "singular": "cat",
+      "plural": "cats",
+      "regular": true
+    },
+    {
+      "singular": "bird",
+      "plural": "birds",
+      "regular": true
+    },
+    {
+      "singular": "rabbit",
+      "plural": "rabbits",
+      "regular": true
+    },
+    {
+      "singular": "hamster",
+      "plural": "hamsters",
+      "regular": true
+    },
+    {
+      "singular": "rat",
+      "plural": "rats",
+      "regular": true
+    },
+    {
+      "singular": "horse",
+      "plural": "horses",
+      "regular": true
+    },
+    {
+      "singular": "cow",
+      "plural": "cows",
+      "regular": true
+    },
+    {
+      "singular": "pig",
+      "plural": "pigs",
+      "regular": true
+    },
+    {
+      "singular": "goat",
+      "plural": "goats",
+      "regular": true
+    },
+    {
+      "singular": "chicken",
+      "plural": "chickens",
+      "regular": true
+    },
+    {
+      "singular": "duck",
+      "plural": "ducks",
+      "regular": true
+    },
+    {
+      "singular": "lion",
+      "plural": "lions",
+      "regular": true
+    },
+    {
+      "singular": "elephant",
+      "plural": "elephants",
+      "regular": true
+    },
+    {
+      "singular": "dolphin",
+      "plural": "dolphins",
+      "regular": true
+    },
+    {
+      "singular": "penguin",
+      "plural": "penguins",
+      "regular": true
+    },
+    {
+      "singular": "giraffe",
+      "plural": "giraffes",
+      "regular": true
+    },
+    {
+      "singular": "bear",
+      "plural": "bears",
+      "regular": true
+    },
+    {
+      "singular": "tiger",
+      "plural": "tigers",
+      "regular": true
+    },
+    {
+      "singular": "monkey",
+      "plural": "monkeys",
+      "regular": true
+    },
+    {
+      "singular": "fox",
+      "plural": "foxes",
+      "regular": false
+    },
+    {
+      "singular": "owl",
+      "plural": "owls",
+      "regular": true
+    },
+    {
+      "singular": "eagle",
+      "plural": "eagles",
+      "regular": true
+    },
+    {
+      "singular": "shark",
+      "plural": "sharks",
+      "regular": true
+    },
+    {
+      "singular": "whale",
+      "plural": "whales",
+      "regular": true
+    },
+    {
+      "singular": "kangaroo",
+      "plural": "kangaroos",
+      "regular": true
+    },
+    {
+      "singular": "zebra",
+      "plural": "zebras",
+      "regular": true
+    },
+    {
+      "singular": "crocodile",
+      "plural": "crocodiles",
+      "regular": true
+    },
+    {
+      "singular": "gorilla",
+      "plural": "gorillas",
+      "regular": true
+    },
+    {
+      "singular": "turtle",
+      "plural": "turtles",
+      "regular": true
+    },
+    {
+      "singular": "panda",
+      "plural": "pandas",
+      "regular": true
+    },
+    {
+      "singular": "rhinoceros",
+      "plural": "rhinoceroses",
+      "regular": false
+    },
+    {
+      "singular": "koala",
+      "plural": "koalas",
+      "regular": true
+    },
+    {
+      "singular": "butterfly",
+      "plural": "butterflies",
+      "regular": false
+    },
+    {
+      "singular": "flamingo",
+      "plural": "flamingos",
+      "regular": true
+    },
+    {
+      "singular": "cheetah",
+      "plural": "cheetahs",
+      "regular": true
+    },
+    {
+      "singular": "hippopotamus",
+      "plural": "hippopotamuses",
+      "regular": false
+    },
+    {
+      "singular": "jaguar",
+      "plural": "jaguars",
+      "regular": true
+    },
+    {
+      "singular": "snake",
+      "plural": "snakes",
+      "regular": true
+    }
+  ],
+  "nature_and_environment": [
+    {
+      "singular": "leaf",
+      "plural": "leaves",
+      "regular": false
+    },
+    {
+      "singular": "cactus",
+      "plural": "cacti",
+      "regular": false
+    },
+    {
+      "singular": "fungus",
+      "plural": "fungi",
+      "regular": false
+    },
+    {
+      "singular": "alga",
+      "plural": "algae",
+      "regular": false
+    },
+    {
+      "singular": "bacterium",
+      "plural": "bacteria",
+      "regular": false
+    },
+    {
+      "singular": "phenomenon",
+      "plural": "phenomena",
+      "regular": false
+    },
+    {
+      "singular": "tree",
+      "plural": "trees",
+      "regular": true
+    },
+    {
+      "singular": "flower",
+      "plural": "flowers",
+      "regular": true
+    },
+    {
+      "singular": "grass",
+      "plural": "grasses",
+      "regular": true
+    },
+    {
+      "singular": "bush",
+      "plural": "bushes",
+      "regular": false
+    },
+    {
+      "singular": "branch",
+      "plural": "branches",
+      "regular": true
+    },
+    {
+      "singular": "seed",
+      "plural": "seeds",
+      "regular": true
+    },
+    {
+      "singular": "root",
+      "plural": "roots",
+      "regular": true
+    },
+    {
+      "singular": "rock",
+      "plural": "rocks",
+      "regular": true
+    },
+    {
+      "singular": "stone",
+      "plural": "stones",
+      "regular": true
+    },
+    {
+      "singular": "mountain",
+      "plural": "mountains",
+      "regular": true
+    },
+    {
+      "singular": "river",
+      "plural": "rivers",
+      "regular": true
+    },
+    {
+      "singular": "stream",
+      "plural": "streams",
+      "regular": true
+    },
+    {
+      "singular": "pond",
+      "plural": "ponds",
+      "regular": true
+    },
+    {
+      "singular": "lake",
+      "plural": "lakes",
+      "regular": true
+    },
+    {
+      "singular": "ocean",
+      "plural": "oceans",
+      "regular": true
+    },
+    {
+      "singular": "sea",
+      "plural": "seas",
+      "regular": true
+    },
+    {
+      "singular": "wave",
+      "plural": "waves",
+      "regular": true
+    },
+    {
+      "singular": "cloud",
+      "plural": "clouds",
+      "regular": true
+    },
+    {
+      "singular": "rain",
+      "plural": "rains",
+      "regular": true
+    },
+    {
+      "singular": "snow",
+      "plural": "snows",
+      "regular": true
+    },
+    {
+      "singular": "forest",
+      "plural": "forests",
+      "regular": true
+    },
+    {
+      "singular": "jungle",
+      "plural": "jungles",
+      "regular": true
+    },
+    {
+      "singular": "desert",
+      "plural": "deserts",
+      "regular": true
+    },
+    {
+      "singular": "valley",
+      "plural": "valleys",
+      "regular": true
+    },
+    {
+      "singular": "volcano",
+      "plural": "volcanoes",
+      "regular": false
+    },
+    {
+      "singular": "reef",
+      "plural": "reefs",
+      "regular": true
+    },
+    {
+      "singular": "glacier",
+      "plural": "glaciers",
+      "regular": true
+    },
+    {
+      "singular": "waterfall",
+      "plural": "waterfalls",
+      "regular": true
+    },
+    {
+      "singular": "beach",
+      "plural": "beaches",
+      "regular": true
+    },
+    {
+      "singular": "cliff",
+      "plural": "cliffs",
+      "regular": true
+    },
+    {
+      "singular": "island",
+      "plural": "islands",
+      "regular": true
+    },
+    {
+      "singular": "swamp",
+      "plural": "swamps",
+      "regular": true
+    },
+    {
+      "singular": "meadow",
+      "plural": "meadows",
+      "regular": true
+    },
+    {
+      "singular": "canyon",
+      "plural": "canyons",
+      "regular": true
+    },
+    {
+      "singular": "cave",
+      "plural": "caves",
+      "regular": true
+    },
+    {
+      "singular": "rainforest",
+      "plural": "rainforests",
+      "regular": true
+    },
+    {
+      "singular": "geyser",
+      "plural": "geysers",
+      "regular": true
+    },
+    {
+      "singular": "marsh",
+      "plural": "marshes",
+      "regular": false
+    },
+    {
+      "singular": "hill",
+      "plural": "hills",
+      "regular": true
+    },
+    {
+      "singular": "prairie",
+      "plural": "prairies",
+      "regular": false
+    },
+    {
+      "singular": "oasis",
+      "plural": "oases",
+      "regular": false
+    },
+    {
+      "singular": "tundra",
+      "plural": "tundras",
+      "regular": true
+    },
+    {
+      "singular": "spring",
+      "plural": "springs",
+      "regular": true
+    }
+  ],
+  "places": [
+
+    {
+      "singular": "city",
+      "plural": "cities",
+      "regular": false
+    },
+    {
+      "singular": "crisis",
+      "plural": "crises",
+      "regular": false
+    },
+    {
+      "singular": "thesis",
+      "plural": "theses",
+      "regular": false
+    },
+    {
+      "singular": "house",
+      "plural": "houses",
+      "regular": true
+    },
+    {
+      "singular": "home",
+      "plural": "homes",
+      "regular": true
+    },
+    {
+      "singular": "apartment",
+      "plural": "apartments",
+      "regular": true
+    },
+    {
+      "singular": "building",
+      "plural": "buildings",
+      "regular": true
+    },
+    {
+      "singular": "room",
+      "plural": "rooms",
+      "regular": true
+    },
+    {
+      "singular": "office",
+      "plural": "offices",
+      "regular": true
+    },
+    {
+      "singular": "store",
+      "plural": "stores",
+      "regular": true
+    },
+    {
+      "singular": "shop",
+      "plural": "shops",
+      "regular": true
+    },
+    {
+      "singular": "market",
+      "plural": "markets",
+      "regular": true
+    },
+    {
+      "singular": "supermarket",
+      "plural": "supermarkets",
+      "regular": true
+    },
+    {
+      "singular": "restaurant",
+      "plural": "restaurants",
+      "regular": true
+    },
+    {
+      "singular": "cafe",
+      "plural": "cafes",
+      "regular": true
+    },
+    {
+      "singular": "school",
+      "plural": "schools",
+      "regular": true
+    },
+    {
+      "singular": "college",
+      "plural": "colleges",
+      "regular": true
+    },
+    {
+      "singular": "university",
+      "plural": "universities",
+      "regular": false
+    },
+    {
+      "singular": "library",
+      "plural": "libraries",
+      "regular": false
+    },
+    {
+      "singular": "museum",
+      "plural": "museums",
+      "regular": true
+    },
+    {
+      "singular": "theater",
+      "plural": "theaters",
+      "regular": true
+    },
+    {
+      "singular": "cinema",
+      "plural": "cinemas",
+      "regular": true
+    },
+    {
+      "singular": "stadium",
+      "plural": "stadiums",
+      "regular": true
+    },
+    {
+      "singular": "hospital",
+      "plural": "hospitals",
+      "regular": true
+    },
+    {
+      "singular": "clinic",
+      "plural": "clinics",
+      "regular": true
+    },
+    {
+      "singular": "pharmacy",
+      "plural": "pharmacies",
+      "regular": false
+    },
+    {
+      "singular": "bank",
+      "plural": "banks",
+      "regular": true
+    },
+    {
+      "singular": "post office",
+      "plural": "post offices",
+      "regular": true
+    },
+    {
+      "singular": "police station",
+      "plural": "police stations",
+      "regular": true
+    },
+    {
+      "singular": "fire station",
+      "plural": "fire stations",
+      "regular": true
+    },
+    {
+      "singular": "airport",
+      "plural": "airports",
+      "regular": true
+    },
+    {
+      "singular": "station",
+      "plural": "stations",
+      "regular": true
+    },
+    {
+      "singular": "bus stop",
+      "plural": "bus stops",
+      "regular": true
+    },
+    {
+      "singular": "park",
+      "plural": "parks",
+      "regular": true
+    },
+    {
+      "singular": "playground",
+      "plural": "playgrounds",
+      "regular": true
+    },
+    {
+      "singular": "garden",
+      "plural": "gardens",
+      "regular": true
+    },
+    {
+      "singular": "mall",
+      "plural": "malls",
+      "regular": true
+    },
+    {
+      "singular": "hotel",
+      "plural": "hotels",
+      "regular": true
+    },
+    {
+      "singular": "motel",
+      "plural": "motels",
+      "regular": true
+    },
+    {
+      "singular": "castle",
+      "plural": "castles",
+      "regular": true
+    },
+    {
+      "singular": "church",
+      "plural": "churches",
+      "regular": false
+    },
+    {
+      "singular": "temple",
+      "plural": "temples",
+      "regular": true
+    },
+    {
+      "singular": "mosque",
+      "plural": "mosques",
+      "regular": true
+    },
+    {
+      "singular": "synagogue",
+      "plural": "synagogues",
+      "regular": true
+    },
+    {
+      "singular": "cathedral",
+      "plural": "cathedrals",
+      "regular": true
+    },
+    {
+      "singular": "palace",
+      "plural": "palaces",
+      "regular": true
+    },
+    {
+      "singular": "tower",
+      "plural": "towers",
+      "regular": true
+    },
+    {
+      "singular": "bridge",
+      "plural": "bridges",
+      "regular": true
+    },
+    {
+      "singular": "tunnel",
+      "plural": "tunnels",
+      "regular": true
+    },
+    {
+      "singular": "road",
+      "plural": "roads",
+      "regular": true
+    },
+    {
+      "singular": "street",
+      "plural": "streets",
+      "regular": true
+    },
+    {
+      "singular": "avenue",
+      "plural": "avenues",
+      "regular": true
+    },
+    {
+      "singular": "boulevard",
+      "plural": "boulevards",
+      "regular": true
+    },
+    {
+      "singular": "highway",
+      "plural": "highways",
+      "regular": true
+    },
+    {
+      "singular": "freeway",
+      "plural": "freeways",
+      "regular": true
+    },
+    {
+      "singular": "alley",
+      "plural": "alleys",
+      "regular": true
+    },
+    {
+      "singular": "lane",
+      "plural": "lanes",
+      "regular": true
+    },
+    {
+      "singular": "path",
+      "plural": "paths",
+      "regular": true
+    },
+    {
+      "singular": "trail",
+      "plural": "trails",
+      "regular": true
+    },
+    {
+      "singular": "sidewalk",
+      "plural": "sidewalks",
+      "regular": true
+    },
+    {
+      "singular": "parking lot",
+      "plural": "parking lots",
+      "regular": true
+    },
+    {
+      "singular": "garage",
+      "plural": "garages",
+      "regular": true
+    },
+    {
+      "singular": "yard",
+      "plural": "yards",
+      "regular": true
+    },
+    {
+      "singular": "gym",
+      "plural": "gyms",
+      "regular": true
+    }
+  ],
+  "original": [
+    {
+      "singular": "The poet",
+      "plural": "The poets"
+    },
+    {
+      "singular": "The girl",
+      "plural": "The girls"
+    },
+    {
+      "singular": "The kid",
+      "plural": "The kids"
+    },
+    {
+      "singular": "The doctor",
+      "plural": "The doctors"
+    },
+    {
+      "singular": "The boy",
+      "plural": "The boys"
+    },
+    {
+      "singular": "The woman",
+      "plural": "The women"
+    },
+    {
+      "singular": "The lawyer",
+      "plural": "The lawyers"
+    },
+    {
+      "singular": "The victim",
+      "plural": "The victims"
+    },
+    {
+      "singular": "The teacher",
+      "plural": "The teachers"
+    },
+    {
+      "singular": "The farmer",
+      "plural": "The farmers"
+    },
+    {
+      "singular": "The friend",
+      "plural": "The friends"
+    },
+    {
+      "singular": "The athlete",
+      "plural": "The athletes"
+    },
+    {
+      "singular": "The mother",
+      "plural": "The mothers"
+    },
+    {
+      "singular": "The guy",
+      "plural": "The guys"
+    },
+    {
+      "singular": "The man",
+      "plural": "The men"
+    },
+    {
+      "singular": "The father",
+      "plural": "The fathers"
+    },
+    {
+      "singular": "The singer",
+      "plural": "The singers"
+    }
+  ],
+  "original_without_the": [
+    {
+      "singular": "poet",
+      "plural": "poets"
+    },
+    {
+      "singular": "girl",
+      "plural": "girls"
+    },
+    {
+      "singular": "kid",
+      "plural": "kids"
+    },
+    {
+      "singular": "doctor",
+      "plural": "doctors"
+    },
+    {
+      "singular": "boy",
+      "plural": "boys"
+    },
+    {
+      "singular": "woman",
+      "plural": "women"
+    },
+    {
+      "singular": "lawyer",
+      "plural": "lawyers"
+    },
+    {
+      "singular": "victim",
+      "plural": "victims"
+    },
+    {
+      "singular": "teacher",
+      "plural": "teachers"
+    },
+    {
+      "singular": "farmer",
+      "plural": "farmers"
+    },
+    {
+      "singular": "friend",
+      "plural": "friends"
+    },
+    {
+      "singular": "athlete",
+      "plural": "athletes"
+    },
+    {
+      "singular": "mother",
+      "plural": "mothers"
+    },
+    {
+      "singular": "guy",
+      "plural": "guys"
+    },
+    {
+      "singular": "man",
+      "plural": "men"
+    },
+    {
+      "singular": "father",
+      "plural": "fathers"
+    },
+    {
+      "singular": "singer",
+      "plural": "singers"
+    }
+  ]
+}

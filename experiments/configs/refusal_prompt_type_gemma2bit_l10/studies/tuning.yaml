@@ -1,0 +1,11 @@
+kind: method_tuning
+experiment_config: experiments/configs/refusal_prompt_type_gemma2bit_l10/experiment.yaml
+methods_config: experiments/configs/refusal_prompt_type_gemma2bit_l10/methods_base.yaml
+
+replication:
+  data_seed: 64
+  num_seeds: 5
+
+output:
+  output_dir: experiment_outputs/refusal_prompt_type_gemma2bit_l10/tuning_trials
+  name: trial

@@ -1,0 +1,21 @@
+kind: label_noise
+experiment_config: experiments/configs/subject_verb_prompt_type_unbalanced_gpt2_l10/experiment.yaml
+methods_config: experiments/configs/subject_verb_prompt_type_unbalanced_gpt2_l10/methods_tuned.yaml
+
+# The dataset and train/validation split use seed 64. Each of the seeds 0--19 is the
+# initialization seed of one replicate and the seed of its label corruption.
+replication:
+  data_seed: 64
+  num_seeds: 20
+
+output:
+  output_dir: experiment_outputs/subject_verb_prompt_type_unbalanced_gpt2_l10/distribution_shift/label_noise
+  name: run
+
+params:
+  # The validation-selected CARE variant for this setting.
+  method_id: care_groupdro
+  # kappa is the fraction of environment labels flipped within each (y, z) cell of the
+  # training and validation splits. The kappa = 0 fit of each seed is the clean reference
+  # for the noisy fits of that seed.
+  kappas: [0.0, 0.02, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5]

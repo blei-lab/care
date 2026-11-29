@@ -1,0 +1,11 @@
+kind: method_tuning
+experiment_config: experiments/configs/subject_verb_prompt_type_unbalanced_gpt2_l11/experiment.yaml
+methods_config: experiments/configs/subject_verb_prompt_type_unbalanced_gpt2_l11/methods_base.yaml
+
+replication:
+  data_seed: 64
+  num_seeds: 5
+
+output:
+  output_dir: experiment_outputs/subject_verb_prompt_type_unbalanced_gpt2_l11/tuning_trials
+  name: trial

@@ -1,0 +1,15 @@
+kind: correlation_sweep
+experiment_config: experiments/configs/subject_verb_prompt_type_unbalanced_gpt2_l10/experiment.yaml
+methods_config: experiments/configs/subject_verb_prompt_type_unbalanced_gpt2_l10/methods_tuned.yaml
+
+replication:
+  data_seed: 64
+  num_seeds: 20
+
+output:
+  output_dir: experiment_outputs/subject_verb_prompt_type_unbalanced_gpt2_l10/distribution_shift/correlation_sweep
+  name: run
+
+params:
+  train_correlation: 0.05
+  test_correlations: [0.95, 0.5, 0.05]

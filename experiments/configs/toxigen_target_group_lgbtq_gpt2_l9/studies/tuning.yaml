@@ -1,0 +1,11 @@
+kind: method_tuning
+experiment_config: experiments/configs/toxigen_target_group_lgbtq_gpt2_l9/experiment.yaml
+methods_config: experiments/configs/toxigen_target_group_lgbtq_gpt2_l9/methods_base.yaml
+
+replication:
+  data_seed: 34
+  num_seeds: 5
+
+output:
+  output_dir: experiment_outputs/toxigen_target_group_lgbtq_gpt2_l9/tuning_trials
+  name: trial

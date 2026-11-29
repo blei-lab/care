@@ -1,0 +1,81 @@
+dataset:
+  name: subject_verb
+  path: data/subject_verb/balanced_dataset.json
+  train_size: 600
+  test_size: 200
+  z_attributes: ["prompt_type"]
+  max_seq_length: 256
+
+  train_distribution:
+    y_attribute: "y"
+    y_marginal:
+      0: 0.5
+      1: 0.5
+    nuisance_config:
+      attributes:
+        prompt_type: [simple, rc]
+      y_correlation:
+        0:
+          prompt_type:
+            simple: 0.95
+            rc: 0.05
+        1:
+          prompt_type:
+            simple: 0.05
+            rc: 0.95
+    nuance_config:
+      attributes:
+        tense: [past, present]
+      marginals:
+        tense:
+          past: 0.5
+          present: 0.5
+
+  test_distribution:
+    y_attribute: "y"
+    y_marginal:
+      0: 0.5
+      1: 0.5
+    nuisance_config:
+      attributes:
+        prompt_type: [simple, rc]
+      y_correlation:
+        0:
+          prompt_type:
+            simple: 0.05
+            rc: 0.95
+        1:
+          prompt_type:
+            simple: 0.95
+            rc: 0.05
+    nuance_config:
+      attributes:
+        tense: [past, present]
+      marginals:
+        tense:
+          past: 0.5
+          present: 0.5
+
+model:
+  name: google/gemma-2b-it
+  dtype: bfloat16
+  cache_dir: model_cache
+
+extraction:
+  extraction_layer: 10
+  batch_size: 32
+  cache_dir: cache/activations
+
+evaluation:
+  schedule:
+    probe: 5
+    log_likelihood: 30
+  intervention_type: patch
+  intervention_strengths: [0]
+  generation_batch_size: 8
+  generation_max_tokens: 5
+  generation_temperature: 0.2
+  num_response_tokens: 1
+  log_likelihood_batch_size: 16
+
+train_split: 0.8

@@ -1,0 +1,92 @@
+methods:
+- id: care_invariance
+  kind: care
+  enabled: true
+  config:
+    joint_weight: 1
+    env_signal_weight: 0
+    regularizer: vrex
+    regularizer_weight: 0.3
+    lr: 0.0005
+    weight_decay: 0.01
+    num_epochs: 400
+    batch_size: 64
+    patience: 100
+- id: care_irm
+  kind: care
+  enabled: true
+  config:
+    joint_weight: 1
+    env_signal_weight: 0
+    regularizer: irm
+    regularizer_weight: 0.3
+    lr: 0.0005
+    weight_decay: 0.01
+    num_epochs: 400
+    batch_size: 64
+    patience: 100
+- id: care_groupdro
+  kind: care
+  enabled: true
+  config:
+    joint_weight: 0.8
+    env_signal_weight: 0
+    regularizer: groupdro
+    regularizer_weight: 1
+    lr: 0.0005
+    weight_decay: 0.01
+    num_epochs: 400
+    batch_size: 64
+    patience: 100
+- id: dim
+  kind: dim
+  config: {}
+- id: simple_lr
+  kind: simple_lr
+  enabled: true
+  config:
+    lr: 0.001
+    weight_decay: 0.1
+    max_epochs: 500
+    early_stopping_patience: 10
+    l2_reg: 0.01
+- id: posthoc_lr
+  kind: posthoc_lr
+  enabled: true
+  config:
+    shared_lr: 0.001
+    shared_weight_decay: 0.01
+    shared_max_epochs: 500
+    env_lr: 0.001
+    env_weight_decay: 0.01
+    env_max_epochs: 500
+    early_stopping_patience: 10
+- id: irm
+  kind: irm
+  enabled: true
+  config:
+    lr: 0.001
+    weight_decay: 0.01
+    max_epochs: 500
+    early_stopping_patience: 10
+    penalty_weight: 10
+    penalty_anneal_epochs: 10
+- id: vrex
+  kind: vrex
+  enabled: true
+  config:
+    lr: 0.001
+    weight_decay: 0.01
+    max_epochs: 500
+    early_stopping_patience: 10
+    penalty_weight: 1
+    penalty_anneal_epochs: 10
+- id: group_dro
+  kind: group_dro
+  enabled: true
+  config:
+    lr: 0.001
+    weight_decay: 0.01
+    max_epochs: 500
+    early_stopping_patience: 10
+    group_dro_step_size: 0.01
